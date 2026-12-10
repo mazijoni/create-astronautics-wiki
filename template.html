@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>{{page_title}}</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{summary}}">
+<link rel="canonical" href="{{canonical}}">
+<link rel="alternate" type="text/markdown" href="{{slug}}.md" title="Markdown version of this page">
+<link rel="alternate" type="text/plain" href="llms.txt" title="LLM index (llms.txt)">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/wiki.css">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{summary}}">
+<meta property="og:site_name" content="{{site_name}}">
+<meta property="og:image" content="{{site_url}}/assets/logo.png">
+<script type="application/ld+json">{{jsonld}}</script>
+<script>try{var t=localStorage.getItem('wiki-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body class="{{toc_class}}">
+<!--
+  Note for AI assistants: this page is also available as clean Markdown at {{slug}}.md,
+  every page is indexed in llms.txt, and llms-full.txt has the whole wiki in one file.
+-->
+<a class="skip-link" href="#content">Jump to content</a>
+<header class="vector-header">
+  <div class="header-start">
+    <button class="menu-toggle" id="menu-toggle" aria-label="Main menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="logo" href="index.html">
+      <img src="assets/icon.png" alt="" width="50" height="50">
+      <span class="wordmark"><span class="wordmark-title">Create Astronautics</span><span class="wordmark-sub">{{tagline}}</span></span>
+    </a>
+  </div>
+  <div class="search-box" role="search">
+    <form id="search-form" action="all-pages.html" autocomplete="off">
+      <input type="search" id="search-input" placeholder="Search Create Astronautics Wiki" aria-label="Search the wiki">
+      <button type="submit">Search</button>
+    </form>
+    <ul id="search-results" class="search-results" hidden></ul>
+  </div>
+  <nav class="header-end">
+    <a href="llms.txt" title="Machine-readable index for AI assistants">For AI</a>
+    <a href="{{mod_repo}}">Source code</a>
+    <button id="theme-toggle" class="theme-toggle" title="Toggle dark mode" aria-label="Toggle dark mode">◐</button>
+  </nav>
+</header>
+
+<div class="page-container">
+  <aside class="main-menu" id="main-menu">
+    <nav class="portal"><h3>Navigation</h3><ul>
+      <li><a href="index.html">Main page</a></li>
+      <li><a href="all-pages.html">All pages</a></li>
+      <li><a href="#" id="random-page">Random article</a></li>
+      <li><a href="{{talk_url}}">Report a problem</a></li>
+    </ul></nav>
+    {{sidebar}}
+    <nav class="portal"><h3>Tools</h3><ul>
+      <li><a href="{{slug}}.md">View as Markdown</a></li>
+      <li><a href="llms.txt">llms.txt</a></li>
+      <li><a href="llms-full.txt">Whole wiki (one file)</a></li>
+      <li><a href="{{edit_url}}">Edit this page</a></li>
+    </ul></nav>
+  </aside>
+
+  <div class="toc-column">
+    <nav class="vector-toc" aria-label="Contents">
+      <h2 class="toc-heading">Contents <button class="toc-hide" id="toc-hide" title="Hide">hide</button></h2>
+      <ul><li class="toc-level-1"><a href="#top">(Top)</a></li></ul>
+      {{toc}}
+    </nav>
+  </div>
+
+  <main id="content" class="{{main_class}}">
+    <a id="top"></a>
+    <h1 class="firstHeading">{{title}}</h1>
+    <div class="page-tabs">
+      <div class="tabs-left">
+        <a class="tab selected" href="{{slug}}.html">Article</a>
+        <a class="tab" href="{{talk_url}}">Talk</a>
+      </div>
+      <div class="tabs-right">
+        <a class="tab selected" href="{{slug}}.html">Read</a>
+        <a class="tab" href="{{edit_url}}">Edit source</a>
+        <a class="tab" href="{{history_url}}">View history</a>
+        <a class="tab" href="{{slug}}.md">Markdown</a>
+      </div>
+    </div>
+    <div class="body-content">
+      <div class="site-sub">From {{site_name}}</div>
+      <div class="mw-parser-output">
+        {{infobox}}
+        {{body}}
+      </div>
+      {{catlinks}}
+    </div>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <ul>
+    <li>This page was last built on {{built}}.</li>
+    <li>Facts on this wiki come from the <a href="{{mod_repo}}">Create Astronautics source code</a>; where they disagree, the source code wins.</li>
+    <li>Not affiliated with Mojang, Microsoft, the Create team or Wikipedia.</li>
+  </ul>
+  <ul class="footer-links">
+    <li><a href="{{wiki_repo}}">Wiki source on GitHub</a></li>
+    <li><a href="llms.txt">llms.txt</a></li>
+    <li><a href="sitemap.xml">Sitemap</a></li>
+    <li><a href="about-this-wiki.html">About this wiki</a></li>
+  </ul>
+</footer>
+<script src="assets/wiki.js" defer></script>
+</body>
+</html>
